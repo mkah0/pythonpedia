@@ -1,0 +1,31 @@
+{% extends 'videos/base.html' %}
+{% block title %}Uploader une vidéo{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+                <h4><i class="fas fa-cloud-upload-alt"></i> Uploader votre vidéo</h4>
+            </div>
+            <div class="card-body">
+                <form method="post" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    
+                    <div class="mb-4">
+                        <label for="video-upload" class="form-label">Sélectionnez une vidéo (max 200 Mo)</label>
+                        <input type="file" class="form-control form-control-lg" id="video-upload" name="file" accept="video/*" required>
+                        <div class="form-text">Formats acceptés : MP4, MOV, AVI, MKV</div>
+                    </div>
+                    
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-success btn-lg">
+                            <i class="fas fa-upload"></i> Uploader et analyser
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

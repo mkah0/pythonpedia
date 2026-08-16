@@ -1,0 +1,104 @@
+{% extends 'videos/base.html' %}
+{% block title %}Upload multiple{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+                <h4><i class="fas fa-cloud-upload-alt"></i> Upload multiple</h4>
+            </div>
+            <div class="card-body">
+                <form id="multi-upload-form" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    
+                    <div class="mb-4">
+                        <label class="form-label">Sélectionnez plusieurs vidéos</label>
+                        <input type="file" class="form-control" id="video-input" 
+                               name="files" accept="video/*" multiple required>
+                        <div class="form-text">Formats acceptés : MP4, MOV, AVI, MKV</div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Options</label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="auto-process" checked>
+                            <label class="form-check-label">Analyser automatiquement</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-success w-100" id="upload-btn">
+                        <i class="fas fa-upload"></i> Uploader tout
+                    </button>
+                </form>
+                
+                <div id="upload-progress" class="mt-4 d-none">
+                    <h5>Progression :</h5>
+                    <div class="progress">
+                        <div id="progress-bar" class="progress-bar progress-bar-striped progress-bar-animated" 
+                             role="progressbar" style="width: 0%">0%</div>
+                    </div>
+                    <ul id="file-list" class="mt-3"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.getElementById('multi-upload-form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const formData = new FormData(this);
+    const files = document.getElementById('video-input').files;
+    
+    if (files.length === 0) {
+        alert('Veuillez sélectionner au moins une vidéo.');
+        return;
+    }
+    
+    const progressDiv = document.getElementById('upload-progress');
+    progressDiv.classList.remove('d-none');
+    const progressBar = document.getElementById('progress-bar');
+    const fileList = document.getElementById('file-list');
+    
+    let uploaded = 0;
+    const total = files.length;
+    
+    for (let i = 0; i < files.length; i++) {
+        const file = files[i];
+        const li = document.createElement('li');
+        li.textContent = `📤 ${file.name} ...`;
+        fileList.appendChild(li);
+        
+        const fileFormData = new FormData();
+        fileFormData.append('file', file);
+        
+        try {
+            const response = await fetch('/upload/', {
+                method: 'POST',
+                body: fileFormData,
+                headers: {
+                    'X-CSRFToken': document.querySelector('[name=csrfmiddlewaretoken]').value
+                }
+            });
+            
+            uploaded++;
+            li.textContent = `✅ ${file.name} - Uploadé avec succès`;
+            
+            const progress = Math.round((uploaded / total) * 100);
+            progressBar.style.width = progress + '%';
+            progressBar.textContent = progress + '%';
+            
+        } catch (error) {
+            li.textContent = `❌ ${file.name} - Erreur : ${error.message}`;
+            li.style.color = 'red';
+        }
+    }
+    
+    progressBar.classList.remove('progress-bar-animated');
+    document.getElementById('upload-btn').disabled = true;
+    document.getElementById('upload-btn').innerHTML = '✅ Upload terminé';
+});
+</script>
+{% endblock %}

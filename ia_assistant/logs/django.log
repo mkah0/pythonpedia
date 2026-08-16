@@ -1,0 +1,71 @@
+INFO 2026-08-14 03:42:09,921 video_processor 2338 125893439628992 🚀 Début du traitement de la vidéo 19
+INFO 2026-08-14 03:42:14,404 video_processor 2338 125893439628992 ✅ Compression réussie : /home/mkaho/projet_perso/ia_assistant/media/videos/compressed/19_compressed.mp4
+INFO 2026-08-14 03:42:15,143 video_processor 2338 125893439628992 ✅ 9 frames extraites
+INFO 2026-08-14 03:42:21,879 video_processor 2338 125893439628992 ✅ Transcription : 379 caractères
+INFO 2026-08-14 03:42:21,884 video_processor 2338 125893439628992 ✅ Traitement terminé pour la vidéo 19
+INFO 2026-08-14 03:42:21,884 metadata_generator 2338 125893439628992 ⏱️ Timeout défini à 87 secondes
+ERROR 2026-08-14 03:42:21,891 views 2338 125893439628992 Erreur traitement vidéo 19: 'MetadataGenerator' object has no attribute '_build_prompt'
+INFO 2026-08-14 03:53:29,285 video_processor 2597 127370806687424 🚀 Début du traitement de la vidéo 20
+INFO 2026-08-14 03:53:35,981 video_processor 2597 127370806687424 ✅ Compression réussie : /home/mkaho/projet_perso/ia_assistant/media/videos/compressed/20_compressed.mp4
+INFO 2026-08-14 03:53:37,466 video_processor 2597 127370806687424 ✅ 9 frames extraites
+INFO 2026-08-14 03:53:43,243 metadata_generator 2597 127370792003264 ✅ Métadonnées générées : #PasDeCadeau
+INFO 2026-08-14 03:53:46,482 video_processor 2597 127370806687424 ✅ Transcription : 379 caractères
+INFO 2026-08-14 03:53:46,487 video_processor 2597 127370806687424 ✅ Traitement terminé pour la vidéo 20
+INFO 2026-08-14 03:54:13,377 metadata_generator 2597 127370806687424 ✅ Métadonnées générées : #CetteChansonViol
+INFO 2026-08-14 03:54:13,395 embedding_service 2597 127370806687424 📥 Téléchargement du modèle all-MiniLM-L6-v2
+INFO 2026-08-14 03:54:17,211 embedding_service 2597 127370806687424 ✅ Embedding text sauvegardé pour vidéo 20
+INFO 2026-08-14 03:56:25,932 video_exporter 2597 127370073732800 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-14 03:56:43,620 video_exporter 2597 127370073732800 ✅ Export LinkedIn : /home/mkaho/projet_perso/ia_assistant/media/exports/20/linkedin.mp4
+INFO 2026-08-14 03:57:11,619 video_exporter 2597 127370073732800 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 00:20:06,361 video_exporter 992 129305141040832 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 00:21:42,183 video_exporter 992 129305115862720 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 00:22:44,550 video_exporter 992 129305132648128 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 00:23:10,316 video_exporter 992 129305132648128 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 00:30:26,666 video_exporter 992 129305141040832 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 01:06:18,999 youtube_publisher 992 129305141040832 ✅ Authentification YouTube réussie
+INFO 2026-08-16 01:06:19,004 youtube_publisher 992 129305141040832 📤 Publication YouTube : #CetteChansonViol
+INFO 2026-08-16 01:06:21,849 youtube_publisher 992 129305141040832 ✅ Vidéo publiée : https://www.youtube.com/watch?v=IJ7wZ83WjeI
+INFO 2026-08-16 01:47:48,784 video_exporter 2249 140011005535936 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+ERROR 2026-08-16 01:47:50,159 youtube_publisher 2249 140011005535936 ❌ Erreur authentification YouTube : ('invalid_scope: Bad Request', {'error': 'invalid_scope', 'error_description': 'Bad Request'})
+INFO 2026-08-16 01:47:50,162 youtube_publisher 2249 140011005535936 📤 SIMULATION YouTube
+INFO 2026-08-16 01:47:50,162 youtube_publisher 2249 140011005535936    Titre : #CetteChansonViol
+INFO 2026-08-16 01:47:50,162 youtube_publisher 2249 140011005535936    Visibilité : unlisted
+INFO 2026-08-16 01:49:24,000 metadata_generator 2249 140010997143232 ✅ Métadonnées générées : Passage à dix : Fins d'examens !
+INFO 2026-08-16 01:50:10,019 video_exporter 2249 140010980357824 ✅ Export TikTok : /home/mkaho/projet_perso/ia_assistant/media/exports/20/tiktok.mp4
+INFO 2026-08-16 01:52:06,780 video_exporter 2249 140010988750528 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+ERROR 2026-08-16 01:52:06,951 youtube_publisher 2249 140010988750528 ❌ Erreur authentification YouTube : ('invalid_scope: Bad Request', {'error': 'invalid_scope', 'error_description': 'Bad Request'})
+INFO 2026-08-16 01:52:06,953 youtube_publisher 2249 140010988750528 📤 SIMULATION YouTube
+INFO 2026-08-16 01:52:06,953 youtube_publisher 2249 140010988750528    Titre : #CetteChansonViol
+INFO 2026-08-16 01:52:06,953 youtube_publisher 2249 140010988750528    Visibilité : unlisted
+INFO 2026-08-16 01:52:58,834 video_processor 2249 140010988750528 🚀 Début du traitement de la vidéo 21
+INFO 2026-08-16 01:53:04,610 video_processor 2249 140010988750528 ✅ Compression réussie : /home/mkaho/projet_perso/ia_assistant/media/videos/compressed/21_compressed.mp4
+INFO 2026-08-16 01:53:05,037 video_processor 2249 140010988750528 ✅ 7 frames extraites
+INFO 2026-08-16 01:53:16,504 video_processor 2249 140010988750528 ✅ Transcription : 565 caractères
+INFO 2026-08-16 01:53:16,511 video_processor 2249 140010988750528 ✅ Traitement terminé pour la vidéo 21
+INFO 2026-08-16 01:53:53,100 metadata_generator 2249 140010988750528 ✅ Métadonnées générées : Avec Code Duro : Qui peut franchir les dix ?
+INFO 2026-08-16 01:53:53,117 embedding_service 2249 140010988750528 📥 Téléchargement du modèle all-MiniLM-L6-v2
+INFO 2026-08-16 01:53:58,050 embedding_service 2249 140010988750528 ✅ Embedding text sauvegardé pour vidéo 21
+INFO 2026-08-16 01:54:49,962 video_exporter 2249 140010988750528 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/21/youtube.mp4
+ERROR 2026-08-16 01:54:50,105 youtube_publisher 2249 140010988750528 ❌ Erreur authentification YouTube : ('invalid_scope: Bad Request', {'error': 'invalid_scope', 'error_description': 'Bad Request'})
+INFO 2026-08-16 01:54:50,108 youtube_publisher 2249 140010988750528 📤 SIMULATION YouTube
+INFO 2026-08-16 01:54:50,109 youtube_publisher 2249 140010988750528    Titre : Avec Code Duro : Qui peut franchir les dix ?
+INFO 2026-08-16 01:54:50,110 youtube_publisher 2249 140010988750528    Visibilité : unlisted
+INFO 2026-08-16 09:03:05,344 video_exporter 2249 140010997143232 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/21/youtube.mp4
+ERROR 2026-08-16 09:03:05,598 youtube_publisher 2249 140010997143232 ❌ Erreur authentification YouTube : ('invalid_scope: Bad Request', {'error': 'invalid_scope', 'error_description': 'Bad Request'})
+INFO 2026-08-16 09:03:05,600 youtube_publisher 2249 140010997143232 📤 SIMULATION YouTube
+INFO 2026-08-16 09:03:05,600 youtube_publisher 2249 140010997143232    Titre : Avec Code Duro : Qui peut franchir les dix ?
+INFO 2026-08-16 09:03:05,600 youtube_publisher 2249 140010997143232    Visibilité : unlisted
+INFO 2026-08-16 09:05:21,365 video_exporter 2249 140010997143232 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/21/youtube.mp4
+INFO 2026-08-16 09:05:48,588 video_exporter 2249 140010988750528 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 10:38:53,607 video_exporter 2249 140010225395392 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 10:39:10,332 video_exporter 2249 140010980357824 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 10:43:25,676 video_exporter 16736 125776567461568 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 10:44:54,138 video_exporter 16736 125776559068864 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/20/youtube.mp4
+INFO 2026-08-16 10:49:51,057 youtube_publisher 16736 125776559068864 ✅ Authentification YouTube réussie
+INFO 2026-08-16 10:49:51,059 youtube_publisher 16736 125776559068864 📤 Publication YouTube : #CetteChansonViol
+INFO 2026-08-16 10:49:53,909 youtube_publisher 16736 125776559068864 ✅ Vidéo publiée : https://www.youtube.com/watch?v=2YqvE7aJED0
+INFO 2026-08-16 10:52:55,831 video_exporter 16736 125776524449472 ✅ Export YouTube : /home/mkaho/projet_perso/ia_assistant/media/exports/21/youtube.mp4
+INFO 2026-08-16 10:52:55,991 youtube_publisher 16736 125776524449472 ✅ Authentification YouTube réussie
+INFO 2026-08-16 10:52:55,992 youtube_publisher 16736 125776524449472 📤 Publication YouTube : Avec Code Duro : Qui peut franchir les dix ?
+INFO 2026-08-16 10:52:57,809 youtube_publisher 16736 125776524449472 ✅ Vidéo publiée : https://www.youtube.com/watch?v=rzDjuhWopyo
+INFO 2026-08-16 10:53:08,890 metadata_generator 16736 125776583194304 ✅ Métadonnées générées : #GoogleViral
