@@ -1,0 +1,37 @@
+# Credentials et tokens (fichiers sensibles)
+ia_assistant/credentials/*.json
+ia_assistant/credentials/*.token
+ia_assistant/credentials/*.key
+*.credentials.json
+*.token.json
+
+# Modèles volumineux (qui seront téléchargés à l'exécution)
+ia_assistant/models/sentence-transformers/
+ia_assistant/models/whisper/
+*.pt
+*.bin
+*.onnx
+*.safetensors
+*.h5
+*.pb
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.*.local
+
+# Dossiers Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Dossiers de logs
+logs/
+*.log
+
+# Téléchargements temporaires
+downloads/
+temp/
+tmp/
