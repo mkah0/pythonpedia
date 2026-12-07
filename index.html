@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Pythonpédia — API publique</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --primary: #306998;
+      --accent: #ffd43b;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 2rem 1rem 3rem;
+    }
+
+    h1 {
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+      font-size: 2.2rem;
+    }
+
+    .intro {
+      color: var(--muted);
+      margin-bottom: 2rem;
+      font-size: 1.05rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    .method {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      font-weight: 700;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      margin-right: 0.5rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.03em;
+    }
+
+    .endpoint {
+      font-size: 1.02rem;
+      margin: 0.3rem 0 0.8rem;
+      word-break: break-word;
+    }
+
+    code {
+      background: #f3f4f6;
+      border-radius: 5px;
+      padding: 0.15rem 0.45rem;
+      font-family: "SFMono-Regular", Consolas, monospace;
+      color: #111827;
+    }
+
+    pre {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin: 0.8rem 0 0;
+      font-size: 0.9rem;
+    }
+
+    ol {
+      padding-left: 1.3rem;
+      margin: 1rem 0 0;
+    }
+
+    li + li {
+      margin-top: 0.5rem;
+    }
+
+    .footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🐍 Pythonpédia</h1>
+
+    <p class="intro">
+      Encyclopédie distribuée de références sur le langage Python.<br>
+      Chaque serveur participant publie une partie des références ;
+      l'ensemble est répliqué progressivement entre les serveurs.
+    </p>
+
+    <h2>API publique</h2>
+
+    <div class="card">
+      <p class="endpoint"><span class="method">GET</span> <code>{{ base }}/ws/topics</code></p>
+      <p>Liste des topics disponibles sur ce serveur.</p>
+      <pre>[ {{ topics | map('tojson') | join(', ') }} ]</pre>
+    </div>
+
+    <div class="card">
+      <p class="endpoint"><span class="method">GET</span> <code>{{ base }}/ws/topic/&lt;nom&gt;</code></p>
+      <p>
+        Items du topic <code>&lt;nom&gt;</code> et leurs URL.<br>
+        Codes : <code>200</code> OK, <code>404</code> si le topic est inconnu.
+      </p>
+      <pre>{
+  "définition": ["https://..."],
+  "tuto": ["https://..."]
+}</pre>
+    </div>
+
+    <div class="card">
+      <p class="endpoint"><span class="method">GET</span> <code>{{ base }}/ws/annuaire</code></p>
+      <p>Liste des serveurs participant au projet connus de ce serveur.</p>
+      <pre>["http://serveur1:8888", "http://serveur2:2000"]</pre>
+    </div>
+
+    <h2>Comment interroger l'encyclopédie</h2>
+    <ol>
+      <li>Interrogez un serveur (n'importe lequel) sur <code>/ws/topics</code> pour découvrir ses topics.</li>
+      <li>Puis <code>/ws/topic/&lt;nom&gt;</code> pour récupérer les URL.</li>
+      <li>Utilisez <code>/ws/annuaire</code> pour découvrir d'autres serveurs et agréger leurs données.</li>
+    </ol>
+
+    <p class="footer"><em>Licence CC BY-NC-ND — projet pédagogique Master Data Science 2.</em></p>
+  </div>
+</body>
+</html>
