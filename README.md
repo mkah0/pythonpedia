@@ -35,17 +35,17 @@ Ouvre un terminal et place-toi dans le répertoire du projet :
 cd /chemin/vers/pythonpedia
 ```
 
-# Vérifie que Git est installé
+### Vérifie que Git est installé
 git --version
 
-# Initialise le dépôt local
+### Initialise le dépôt local
 git init
 
-# Ajoute tous les fichiers (le .gitignore prendra effet automatiquement)
+### Ajoute tous les fichiers (le .gitignore prendra effet automatiquement)
 git add .
 
-# Vérifie ce qui va être commité (assure-toi que .env, venv etc. n'apparaissent pas)
+### Vérifie ce qui va être commité (assure-toi que .env, venv etc. n'apparaissent pas)
 git status
 
-# Premier commit
+### Premier commit
 git commit -m "Initial commit: Pythonpédia REST API and collection client"
